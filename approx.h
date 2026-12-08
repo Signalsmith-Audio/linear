@@ -3,6 +3,7 @@
 
 #include <cmath>
 #include <complex>
+#include <random>
 
 namespace signalsmith { namespace linear {
 
@@ -120,9 +121,9 @@ struct Approx {
 			}
 		}
 	private:
-		uint64_t state;
+		uint64_t state = 0;
 		static constexpr uint64_t multiply = 6364136223846793005ULL;
-		uint64_t add;
+		uint64_t add = 0;
 	} pcg32;
 
 protected:
